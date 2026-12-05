@@ -4,6 +4,8 @@ All notable changes to Feader RSS are documented in this file.
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-05
+
 ### Security
 - The panel no longer reads `rss-reader.json` or `preferences.json` whole into
   the shell. Both are read with a 1 MiB ceiling that is checked before the
