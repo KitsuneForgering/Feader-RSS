@@ -227,3 +227,7 @@ movable release tag itself.
 
 - [`docs/CHANGELOG.md`](docs/CHANGELOG.md) — release history.
 - [`docs/TODO.md`](docs/TODO.md) — roadmap and prioritized backlog.
+
+## License
+
+[BSD 3-Clause](LICENSE).
